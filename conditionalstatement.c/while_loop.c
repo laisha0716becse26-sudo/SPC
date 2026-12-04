@@ -4,5 +4,7 @@ int main(){
     while(i<=10){
         printf("%d\n",i);
         i++;
+        printf("The value of i is %d\n",i);
     }
 }
+
